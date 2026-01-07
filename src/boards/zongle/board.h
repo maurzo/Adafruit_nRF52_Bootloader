@@ -64,7 +64,7 @@
 #define USB_DESC_CDC_ONLY_PID 0x00D8
 
 #define UF2_PRODUCT_NAME      "Zongle"
-#define UF2_VOLUME_LABEL      "ZongleBOOT"
+#define UF2_VOLUME_LABEL      "ZONGLE"
 #define UF2_BOARD_ID          "nRF52833-zongle-v0.0.5"
 #define UF2_INDEX_URL         "https://github.com/vuoz/zongle"
 
